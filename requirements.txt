@@ -26,7 +26,7 @@ django-storages==1.9.1
 djangorestframework==3.11.0
 djangorestframework-jwt==1.11.0
 djangorestframework-simplejwt==4.4.0
-docutils==0.15.2
+docutils==0.23.1
 drf-yasg==1.17.1
 entrypoints==0.3
 gunicorn==20.0.4
