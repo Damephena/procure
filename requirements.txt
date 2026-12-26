@@ -36,7 +36,7 @@ itypes==1.2.0
 jedi
 Jinja2==2.11.2
 jmespath==0.10.0
-Markdown==3.2.2
+Markdown==3.8.1
 MarkupSafe==1.1.1
 oauthlib==3.1.0
 openapi-codec==1.3.2
